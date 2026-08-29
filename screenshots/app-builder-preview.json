@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "NEPBEADS — Authentic Nepali Rudraksha",
+      "hasCanvas": false,
+      "bodyTextLen": 5452,
+      "bodyTextHash": "4dde0be7d60995dd6e4c5f551208422ce38c091f75bf5bc6d152fcc0975a433d",
+      "bodyTextPrefix": "HAND-SELECTED NEPALI RUDRAKSHA · INQUIRE ON WHATSAPP · WORLDWIDE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "NEPBEADS — Authentic Nepali Rudraksha",
+      "hasCanvas": false,
+      "bodyTextLen": 5539,
+      "bodyTextHash": "cba3d832e4b3086d06096001c5e3bb7009e1533bd99989bdcd9b8b8c87794f1c",
+      "bodyTextPrefix": "HAND-SELECTED NEPALI RUDRAKSHA · INQUIRE ON WHATSAPP · WORLDWIDE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

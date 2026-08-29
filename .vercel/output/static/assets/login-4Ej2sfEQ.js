@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CM8U5GxS.js";import{m as t}from"./index-CmP1hVl7.js";var n=e(),r=()=>(0,n.jsx)(t,{callbackURL:`/admin`,title:`Admin sign in`});export{r as component};
